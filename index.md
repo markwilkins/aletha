@@ -1,4 +1,4 @@
-## Test Stuff
+## Aletha
 
 By Mark Wilkins
 
@@ -9,3 +9,7 @@ This will be the first paragraph. Kind of an introduction of sorts. But this is 
 ### Second section
 
 And now we have more filler text that is just a bunch of words strung together in a meaningless fashion in order to have this be more than one line. And who knows, maybe even will make it a second sentence in length.
+
+---
+
+© 2026 Mark Wilkins. All rights reserved.
