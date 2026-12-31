@@ -3,3 +3,33 @@
 $content-width: 680px;
 $base-font-size: 18px;
 @import "minima";
+
+// Incoming text messages: ***like this***
+strong em, em strong {
+  font-family: Menlo, Consolas, monospace;
+  font-size: 0.9em;
+  font-weight: normal;
+  font-style: normal;
+  color: #2a5d84;
+}
+
+// Poem: > lines
+blockquote {
+  margin-left: 2em;
+  padding-left: 0;
+  border-left: none;
+  color: inherit;
+  font-family: Georgia, serif;
+  font-size: inherit;
+  font-style: italic;
+  letter-spacing: normal;
+  p { white-space: pre-line; } // keep the poem's line breaks
+  br { display: none; }        // avoid doubled breaks
+}
+
+// Google Docs exports each poem line as its own quote, with a blank line
+// between; cancel the paragraph gap so they read as consecutive lines
+blockquote + blockquote,
+blockquote p + p {
+  margin-top: -$spacing-unit / 2;
+}
