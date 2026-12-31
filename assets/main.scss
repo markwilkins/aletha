@@ -33,3 +33,6 @@ blockquote + blockquote,
 blockquote p + p {
   margin-top: -$spacing-unit / 2;
 }
+
+// Space around --- rules (scene breaks, copyright line)
+hr { margin: 2em 0 1em; }
