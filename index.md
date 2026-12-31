@@ -1,4 +1,6 @@
-## Aletha
+---
+title: Aletha
+---
 
 By Mark Wilkins
 
