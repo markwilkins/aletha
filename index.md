@@ -13,3 +13,5 @@ And now we have more filler text that is just a bunch of words strung together i
 ---
 
 © 2026 Mark Wilkins. All rights reserved.
+
+<script data-goatcounter="https://tetrachord.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
