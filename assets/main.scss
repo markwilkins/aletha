@@ -2,12 +2,12 @@
 ---
 $content-width: 680px;
 $base-font-size: 18px;
+@import url("https://fonts.googleapis.com/css2?family=Nunito&display=swap");
 @import "minima";
 
 // Incoming text messages: ***like this***
 strong em, em strong {
-  font-family: Menlo, Consolas, monospace;
-  font-size: 0.9em;
+  font-family: Nunito, sans-serif;
   font-weight: normal;
   font-style: normal;
   color: #2a5d84;
