@@ -216,11 +216,11 @@ I upgraded my usual ‘Huh’ and said, “Well?” Stacy responded, “I’m no
 
 Shaun could barely contain himself and said, “Look at this\! Here are the numbers associated with the letters of that name.”, and he laid a scrap of paper in front of me. It showed the following for the letters in ‘Aletha’ with their corresponding position in the Greek alphabet:
 
-	**A (alpha): 1**  
-	**L (lambda): 11**  
-	**E (eta): 7**  
-	**Th (theta): 8**  
-	**A (alpha): 1**
+**A (alpha): 1**  
+**L (lambda): 11**  
+**E (eta): 7**  
+**Th (theta): 8**  
+**A (alpha): 1**
 
 **And a calculation:**
 
